@@ -13,7 +13,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #64d593;
+  background: #2B9BFF;
   padding: 30px;
 }
 
@@ -138,7 +138,7 @@ body {
   bottom: 0;
   height: 3px;
   width: 25px;
-  background: #598666;
+  background: #2B9BFF;
 }
 
 .forms .signup-form .title:before {
@@ -172,12 +172,12 @@ body {
 
 .form-content .input-box input:focus,
 .form-content .input-box input:valid {
-  border-color: #598666;
+  border-color: #2B9BFF;
 }
 
 .form-content .input-box i {
   position: absolute;
-  color: #598666;
+  color: #2B9BFF;
   font-size: 17px;
 }
 
@@ -202,7 +202,7 @@ body {
 
 .forms .form-content .button input {
   color: #fff;
-  background: #598666;
+  background: #2B9BFF;
   border-radius: 6px;
   padding: 0;
   cursor: pointer;
@@ -210,11 +210,11 @@ body {
 }
 
 .forms .form-content .button input:hover {
-  background: #598666;
+  background: #2B9BFF;
 }
 
 .forms .form-content label {
-  color: #598666;
+  color: #2B9BFF;
   cursor: pointer;
 }
 

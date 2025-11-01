@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Login et Inscription | Aigles</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
     <!-- Fontawesome CDN Link -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,7 +30,7 @@
     <link href="../../assets/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
     <!-- Customized Bootstrap Stylesheet -->
-    <link href="../../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
     <link href="../../assets/css/style.css" rel="stylesheet">
@@ -73,6 +73,7 @@
     <!-- PrimeNG Toast Component -->
     <p-toast></p-toast>
 
+    
     <div class="container">
         <input type="checkbox" id="flip">
         <div class="cover">
@@ -168,7 +169,7 @@
                                     <small *ngIf="signupForm.errors?.['notMatching']" class="error-text">Les mots de passe ne correspondent pas</small>
                                 </div>
                             </div>
-                            Vous êtes
+                            Vous êtes
                             <div class="form-check-container">
                                 <div class="form-check-container">
                                     <input class="form-check-input" type="radio" formControlName="userType"
@@ -178,7 +179,7 @@
                                 <div class="form-check-container">
                                     <input class="form-check-input" type="radio" formControlName="userType"
                                         value="etudiant" (change)="onUserTypeChange($event)">
-                                    <div class="form-check-label">Étudiant</div>
+                                    <div class="form-check-label">Étudiant</div>
                                 </div>
                             </div>
 
@@ -200,20 +201,20 @@
                                 </div>
                                 <div class="input-box">
                                     <i class=""></i>
-                                    <textarea formControlName="aboutUs" placeholder="À propos de nous"></textarea>
+                                    <textarea formControlName="aboutUs" placeholder="À propos de nous"></textarea>
                                     <div *ngIf="submitted && signupForm.get('aboutUs')?.errors">
                                         <small *ngIf="signupForm.get('aboutUs')?.errors?.['required']" class="error-text">Ce champ est requis</small>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Champ pour étudiant -->
+                            <!-- Champ pour étudiant -->
                             <div *ngIf="userType === 'etudiant'">
                                 <div class="input-box">
                                     <i class="fas fa-school"></i>
-                                    <input type="text" formControlName="university" placeholder="Université" />
+                                    <input type="text" formControlName="university" placeholder="Université" />
                                     <div *ngIf="submitted && signupForm.get('university')?.errors">
-                                        <small *ngIf="signupForm.get('university')?.errors?.['required']" class="error-text">L'université est requise</small>
+                                        <small *ngIf="signupForm.get('university')?.errors?.['required']" class="error-text">L'université est requise</small>
                                     </div>
                                 </div>
                                 <div class="input-box">
@@ -225,7 +226,7 @@
                                 </div>
                                 <div class="input-box">
                                     <i class="fas fa-file-upload"></i>
-                                    <input type="file" formControlName="cvUrl" placeholder="Télécharger votre CV" />
+                                    <input type="file" formControlName="cvUrl" placeholder="Télécharger votre CV" />
                                     <div *ngIf="submitted && signupForm.get('cvUrl')?.errors">
                                         <small *ngIf="signupForm.get('cvUrl')?.errors?.['required']" class="error-text">Le CV est requis</small>
                                     </div>
@@ -237,7 +238,7 @@
                             </div>
                             <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
 
-                            <div class="text sign-up-text">Vous avez déjà un compte ? <label for="flip">Se
+                            <div class="text sign-up-text">Vous avez déjà un compte ? <label for="flip">Se
                                     connecter</label></div>
                         </div>
                     </form>
@@ -247,11 +248,10 @@
     </div>
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../../assets/lib/wow/wow.min.js"></script>
-    <script src="../../assets/lib/easing/easing.min.js"></script>
-    <script src="../../assets/lib/waypoints/waypoints.min.js"></script>
-    <script src="../../assets/lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="../assets/lib/wow/wow.min.js"></script>
+    <script src="../assets/lib/easing/easing.min.js"></script>
+    <script src="../assets/lib/waypoints/waypoints.min.js"></script>
+    <script src="../assets/lib/owlcarousel/owl.carousel.min.js"></script>
 
     <!-- Template Javascript -->
     <script src="../../assets/js/main.js"></script>
-
